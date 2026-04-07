@@ -1,0 +1,77 @@
+HR Analytics Dashboard – Project Report
+1. Project Overview
+
+The HR Analytics Dashboard is designed to provide a comprehensive view of workforce data, focusing on employee distribution, attrition patterns, and demographic insights. The goal is to enable HR teams to make informed decisions regarding retention, hiring, and workforce planning.
+
+2. Key Metrics Summary
+Total Employees: 1,470
+Active Employees: 1,233
+Attrition Count: 237
+Average Age: 37 years
+Attrition Rate: ~16% (interpreted from context)
+
+3. Dashboard Components & Insights
+3.1 Attrition by Department
+R&D has the highest attrition (~56%)
+Sales contributes significantly (~39%)
+HR shows minimal attrition
+
+Insight: Core business functions (Sales & R&D) are most impacted, indicating possible workload or performance pressure.
+
+3.2 Attrition by Age Group
+Highest attrition occurs in:
+25–34 age group
+35–44 age group
+Lower attrition in:
+Under 25
+Over 55
+
+Insight: Mid-career employees are more likely to leave, possibly due to career growth opportunities elsewhere.
+
+3.3 Job Role Analysis
+
+Top roles by employee count:
+
+Sales Executive
+Research Scientist
+Laboratory Technician
+
+Insight: These roles also show higher attrition, suggesting role-specific challenges such as stress, targets, or limited growth.
+
+3.4 Attrition by Education
+Highest attrition in:
+Life Sciences
+Medical
+Moderate attrition in:
+Marketing
+Technical fields
+
+Insight: Domain-specific retention strategies may be required.
+
+3.5 Age Band Gender Distribution
+Balanced male-female distribution across most age groups
+Slight dominance of one gender in certain age bands
+
+Insight: No major gender imbalance driving attrition, indicating other factors are more influential.
+
+4. Key Findings
+Mid-career attrition is highest (25–44 age range)
+Sales and R&D departments are most affected
+High-demand roles show higher churn
+Education background influences attrition patterns
+
+5. Recommendations
+Introduce career progression plans for mid-level employees
+Improve engagement and incentives in Sales & R&D
+Conduct exit interviews and sentiment analysis
+Offer upskilling programs for high-risk groups
+Optimize workload distribution in critical roles
+
+6. Tools & Skills Used
+Power BI (Data visualization & dashboarding)
+Data Modeling
+DAX Calculations
+Data Storytelling
+
+7. Conclusion
+This dashboard demonstrates how HR data can be transformed into actionable insights. By identifying attrition trends across departments, roles, and demographics, organizations can proactively design strategies to improve employee retention and overall productivity.
